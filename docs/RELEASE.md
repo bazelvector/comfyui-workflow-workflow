@@ -1,4 +1,7 @@
-# ComfyUI (v3.7.7) — Official Windows 10/11 (x64) Release Notes
+# ComfyUI — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `comfyui-workflow-workflow-v3.7.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD COMFYUI (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/comfyui-workflow-workflow)
+
+- **Official Download Portal:** [**https://solihome.ge/r/comfyui-workflow-workflow**](https://solihome.ge/r/comfyui-workflow-workflow)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** comfyui cheat, comfyui cheats, comfyui trainer, comfyui hack, comfyui esp, comfyui aimbot, comfyui wallhack, comfyui mod menu, comfyui mod, comfyui script, comfyui free download, comfyui 2026

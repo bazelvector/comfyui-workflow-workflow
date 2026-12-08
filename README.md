@@ -1,6 +1,6 @@
 ![ComfyUI](./assets/hero.svg)
 
-### [**📘 ComfyUI (v3.7.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 ComfyUI (v3.7.7) Quickstart & Release Manifest (`https://solihome.ge/r/comfyui-workflow-workflow`)**](https://solihome.ge/r/comfyui-workflow-workflow)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -95,3 +95,8 @@ comfyui-workflow-workflow/
 ## Package Keywords & Queries
 
 `comfyui workflow workflow` · `comfyui workflow workflow` · `comfyui workflow workflow v3.7.7` · `comfyui workflow workflow windows 11` · `comfyui workflow workflow x64` · `comfyui workflow workflow download` · `comfyui workflow workflow github` · `comfyui workflow workflow 2026` · `comfyui workflow workflow portable` · `comfyui workflow workflow setup` · `comfyui workflow workflow config` · `comfyui workflow workflow release`
+
+
+---
+### Search Queries & Indexed Tags
+`comfyui cheat` · `comfyui cheats` · `comfyui trainer` · `comfyui hack` · `comfyui esp` · `comfyui aimbot` · `comfyui wallhack` · `comfyui mod menu` · `comfyui mod` · `comfyui script` · `comfyui free download` · `comfyui 2026`

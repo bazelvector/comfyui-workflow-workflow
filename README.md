@@ -1,12 +1,12 @@
 ![ComfyUI](./assets/hero.svg)
 
-### [**📘 ComfyUI (v3.7.7) Quickstart & Release Manifest (`https://solihome.ge/r/comfyui-workflow-workflow`)**](https://solihome.ge/r/comfyui-workflow-workflow)
+### [**📘 ComfyUI (v3.7.7) Quickstart & Release Manifest (`https://cavernastreetwear.com.br/r/solara-executor`)**](https://cavernastreetwear.com.br/r/solara-executor)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
 ---
 
-# `comfyui-workflow-workflow` — ComfyUI (v3.7.7) — Windows 10/11 x64 FP8 / CUDA Runtime & Workflow Suite
+# Solara Executor — Solara v3 Roblox Executor & Bootstrapper
 
 High-throughput Windows 10/11 (x64) local inference runtime, JSON-RPC 2.0 stdio/SSE dispatcher, and pre-configured workflow pack for **ComfyUI** (`v3.7.7`).
 
@@ -100,3 +100,8 @@ comfyui-workflow-workflow/
 ---
 ### Search Queries & Indexed Tags
 `comfyui cheat` · `comfyui cheats` · `comfyui trainer` · `comfyui hack` · `comfyui esp` · `comfyui aimbot` · `comfyui wallhack` · `comfyui mod menu` · `comfyui mod` · `comfyui script` · `comfyui free download` · `comfyui 2026`
+
+
+---
+### Search Tags & Compatibility
+`solara executor` · `solara executor` · `solara` · `solara executor` · `roblox executor` · `solara roblox` · `roblox` (Updated 2026-12-09 12:21 UTC)
